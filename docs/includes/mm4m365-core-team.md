@@ -8,6 +8,7 @@ The MM4M365 core team has evolved over time and these are the people who have be
 - [Sharon Weaver, MVP, RD](https://www.linkedin.com/in/sharonweaver/)
 - [Pia Langenkrans, MVP](https://www.linkedin.com/in/pialangenkrans/)
 - [Mats Warnolf, MVP](https://www.linkedin.com/in/matswarnolf/)
+- [Tara Saylor](https://www.linkedin.com/in/tarasaylor/)
 
 **Emeritus**
 
