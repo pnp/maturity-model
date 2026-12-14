@@ -211,7 +211,7 @@ She also argued forcefully that managers, not IT, will become "bosses" of agents
 
 October 2025 | Recording: <a href="https://www.youtube.com/watch?v=2c3tSHdf0cg" target="_blank">YouTube</a>
 
-**Speaker(s):** <a href="https://www.linkedin.com/in/anokheetara/" target="_blank">Tara Saylor</a>
+**Speaker(s):** <a href="https://www.linkedin.com/in/tarasaylor/" target="_blank">Tara Saylor</a>
 
 **Summary:** Tara Saylor presented an updated perspective on the Communications competency, bringing her unique experience as a corporate communications professional who moved to enterprise IT. She walked through the maturity levels with practical examples, emphasizing that Level 100 is ad hoc and demand-driven (appropriate for small organizations), Level 200 introduces distributed channels without coordination, Level 300 adds governance and repeatable processes with targeting and feedback, Level 400 involves sophisticated listening and adjustment (exemplified by her COVID task force work with weekly newsletters and Reddit scraping), and Level 500 treats internal communications like external marketing with personalized journeys.
 
