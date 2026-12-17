@@ -156,8 +156,8 @@ Note: Changelog started in January, 2021
  
 | Article | Principal Author |
 |---|---|
-| Security Competency | [Mats Wornolf, MVP](https://www.linkedin.com/in/matswarnolf/) |
-| Elevating Security | [Mats Wornolf, MVP](https://www.linkedin.com/in/matswarnolf/) |
+| Security Competency | [Mats Warnolf, MVP](https://www.linkedin.com/in/matswarnolf/) |
+| Elevating Security | [Mats Warnolf, MVP](https://www.linkedin.com/in/matswarnolf/) |
  
 ### Updated Articles - March, 2026
  
